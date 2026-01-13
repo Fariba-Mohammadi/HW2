@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: rgb(143, 209, 222);}
+        nav a { margin-right: 15px; text-decoration: none; color: blue; }
+        form { max-width: 400px; }
+        label { display: block; margin-top: 10px; }
+
+        .navbar {
+            justify-self: center;
+            align-items: center;
+            font-size: medium;
+        }
+        .link {
+            color: #161250;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .link:hover {
+            background-color: #1060ab;
+            color: white;
+        }
+
+        
+        header {
+            background-color: rgb(85, 192, 242);
+            padding: 25px 0;
+        }
+
+        footer {
+            background-color: rgb(85, 192, 242);
+            padding: 25px 0;
+            text-align: center;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .contact-box {
+    max-width: 400px;
+    margin: 30px auto;      /* وسط‌چین کردن */
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.contact-box label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.contact-box textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.contact-box button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background-color: #2182b3;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <nav  class="navbar">
+        <a class="link"href="index.html">🏠Home</a>
+        <a class="link"href="about-me.html">👤About Me</a>
+        <a class="link"href="contact.html">✉️Contact Me</a>
+        <a class="link"href="gallery.html">🖼️Gallery</a>
+    </nav>
+</header>
+
+<main>
+    <h1 style="text-align:center;">Contact Me</h1>
+
+    <div class="contact-box">
+        <form>
+            <label>Name</label>
+            <input type="text" required>
+
+            <label>Email</label>
+            <input type="email" required>
+
+            <label>Message</label>
+            <textarea required></textarea>
+
+            <p>Gender</p>
+            <label><input type="radio" name="gender" required> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+
+            <p>Interests</p>
+            <label><input type="checkbox"> Coding</label>
+            <label><input type="checkbox"> Music</label>
+
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2026 My Personal Hub</p>
+</footer>
+
+</body>
+</html>
